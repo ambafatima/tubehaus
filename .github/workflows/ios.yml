@@ -19,8 +19,8 @@ env:
 
 jobs:
   ipa:
-    # Apple Silicon (M1): faster than Intel
-    runs-on: macos-15
+    # fork test build only: the arm64 queue had no free machines
+    runs-on: macos-15-intel
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
